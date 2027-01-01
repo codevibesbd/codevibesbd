@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/codevibes-logo.png" alt="Codevibes Software Solutions logo, since 2022" width="260">
+
 # Codevibes Software Solutions
 
 **Software company in Dhaka, Bangladesh**
