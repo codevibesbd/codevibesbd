@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/codevibes-logo.png" alt="Codevibes Software Solutions logo, since 2022" width="260">
+<img src="assets/codevibes-logo.png" alt="Codevibes Software Solutions logo" width="360">
 
 # Codevibes Software Solutions
 
