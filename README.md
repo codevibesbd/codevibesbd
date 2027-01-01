@@ -33,14 +33,34 @@ Several of our client projects live in private repositories. To hear about our w
 
 ## Software development services
 
-- Websites, web apps and dashboards
-- Android and iOS apps
-- ERP, POS and other business software
-- UI/UX design
-- Maintenance, hosting and updates
-- System design
-- Server design and management
-- Business server design and setup
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🌐 Web and mobile</h3>
+Websites, web apps and dashboards<br>
+Android and iOS apps
+</td>
+<td width="50%" valign="top">
+<h3>🏢 Business software</h3>
+ERP, POS and other business software<br>
+UI/UX design
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🖥️ Servers and systems</h3>
+System design<br>
+Server design and management<br>
+Business server design and setup
+</td>
+<td width="50%" valign="top">
+<h3>🛠️ Ongoing support</h3>
+Maintenance<br>
+Hosting<br>
+Updates
+</td>
+</tr>
+</table>
 
 ## Tools we use
 
