@@ -19,17 +19,14 @@ Several of our client projects live in private repositories. To hear about our w
 
 ## Our work
 
-System design and web development for:
+| Project | What it does | Stack | Links |
+|---|---|---|---|
+| **Starkbags** | Corporate website for a luggage and backpack manufacturer in Dhaka, aimed at international buyers | Laravel, Tailwind CSS, GSAP | |
+| **PolicyBridge Advisory** | Advisory firm website with its own admin panel | Node.js, Express | [Site](https://policybridgeadvisory.com/) |
+| **Al-Ihsan** | Islamic online store with cart, checkout, inventory and admin panel | Laravel, Tailwind CSS, Stripe, PayPal | [Site](https://al-ihsan.ca) |
+| **Avila Classic** | Website for a wholesale luggage and backpack distributor in New York, with product pages, inquiries and admin panel | Laravel, Tailwind CSS | |
 
-- Ridersbag
-- Starkbags
-- Avila Classic
-- McAndrew Leadership
-- [PolicyBridge Advisory](https://policybridgeadvisory.com/)
-- [Al-Ihsan](https://al-ihsan.ca), Islamic store
-- Roadiesbd, shoe brand
-- Lavins, clothing brand
-- SKCL-BD, garments industry
+**More clients:** Ridersbag, McAndrew Leadership, Roadiesbd (shoes), Lavins (clothing), SKCL-BD (garments)
 
 ## Software development services
 
