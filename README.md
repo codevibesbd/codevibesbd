@@ -1,6 +1,6 @@
-<img src="assets/codevibes-logo.png" alt="Codevibes Software Solutions logo" align="right" width="220">
-
 # Codevibes Software Solutions
+
+<img src="assets/codevibes-logo.png" alt="Codevibes Software Solutions logo" align="right" width="220">
 
 **Software company in Dhaka, Bangladesh.** Building websites, mobile apps and business software, and designing and managing servers.
 
