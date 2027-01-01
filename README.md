@@ -35,37 +35,35 @@ Several of our client projects live in private repositories. To hear about our w
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <h3>🌐 Web development</h3>
 Websites<br>
 Web apps and dashboards
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <h3>📱 Mobile apps</h3>
 Android apps<br>
 iOS apps
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <h3>🏢 Business software</h3>
 ERP and POS<br>
 Other business software
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td width="33%" valign="top">
 <h3>🎨 UI/UX design</h3>
 Interface design<br>
 User experience design
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <h3>🖥️ Servers and systems</h3>
 System design<br>
 Server design and management<br>
 Business server design and setup
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <h3>🛠️ Support</h3>
 Maintenance and updates<br>
 Hosting
