@@ -25,8 +25,11 @@ Several of our client projects live in private repositories. To hear about our w
 | **PolicyBridge Advisory** | Advisory firm website with its own admin panel | Node.js, Express | [Site](https://policybridgeadvisory.com/) |
 | **Al-Ihsan** | Islamic online store with cart, checkout, inventory and admin panel | Laravel, Tailwind CSS, Stripe, PayPal | [Site](https://al-ihsan.ca) |
 | **Avila Classic** | Website for a wholesale luggage and backpack distributor in New York, with product pages, inquiries and admin panel | Laravel, Tailwind CSS | |
-
-**More clients:** Ridersbag, McAndrew Leadership, Roadiesbd (shoes), Lavins (clothing), SKCL-BD (garments)
+| **Ridersbag** | System design and web development | — | |
+| **McAndrew Leadership** | System design and web development | — | |
+| **Roadiesbd** | System design and web development for a shoe brand | — | |
+| **Lavins** | System design and web development for a clothing brand | — | |
+| **SKCL-BD** | System design and web development for a garments business | — | |
 
 ## Software development services
 
