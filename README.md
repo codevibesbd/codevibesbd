@@ -1,31 +1,16 @@
-<div align="center">
-
-<img src="assets/codevibes-logo.png" alt="Codevibes Software Solutions logo" width="360">
+<img src="assets/codevibes-logo.png" alt="Codevibes Software Solutions logo" align="right" width="220">
 
 # Codevibes Software Solutions
 
-**Software company in Dhaka, Bangladesh**
+**Software company in Dhaka, Bangladesh.** Building websites, mobile apps and business software, and designing and managing servers.
 
-Web development, mobile apps, business software, system design and server management
+Several of our client projects live in private repositories. To hear about our work, visit [codevibes.com.bd](https://codevibes.com.bd) or email us.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/codevibes-software-solutions)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/codevibesbd/)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CODEVIBES)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codevibesbd)
-[![Website](https://img.shields.io/badge/Website-codevibes.com.bd-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://codevibes.com.bd)
-[![Email](https://img.shields.io/badge/Email-hello%40codevibes.com.bd-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@codevibes.com.bd)
+[Website](https://codevibes.com.bd) · [LinkedIn](https://www.linkedin.com/company/codevibes-software-solutions) · [Instagram](https://www.instagram.com/codevibesbd/) · [YouTube](https://www.youtube.com/@CODEVIBES) · [GitHub](https://github.com/codevibesbd) · [Email](mailto:hello@codevibes.com.bd)
 
-[About](#about-codevibes) · [Our work](#our-work) · [Services](#software-development-services) · [Tools](#tools-we-use) · [Contact](#contact-codevibes)
-
-</div>
+<br clear="right">
 
 ---
-
-## About Codevibes
-
-Codevibes Software Solutions (Codevibes BD) builds websites, mobile apps and business software, and designs and manages servers.
-
-We're happy to hear about new projects. Email us at hello@codevibes.com.bd.
 
 ## Our work
 
